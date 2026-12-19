@@ -1,0 +1,13 @@
+[project]
+name = "ai-engineering-bootcamp"
+version = "0.1.0"
+description = "A local-first portfolio for applied AI engineering and LLM evaluation."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "requests>=2.32,<3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
