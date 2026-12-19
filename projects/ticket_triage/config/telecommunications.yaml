@@ -1,0 +1,24 @@
+# Business configuration for telecommunications ticket triage
+
+config_version: "1.0.0"
+
+industry: telecommunications
+
+categories:
+  - billing
+  - technical
+  - account
+  - other
+
+definitions:
+  billing: Payments, incorrect charges and refunds.
+  technical: Connectivity and service performance.
+  account: Login, authentication and account suspension.
+  other: General inquiries.
+
+rules:
+  - Prioritize the primary unresolved customer problem.
+  - Login and authentication problems belong to account.
+  - Successful payment without service belongs to technical.
+  - Explicit refund requests belong to billing.
+  - Unspecified failures belong to technical.
