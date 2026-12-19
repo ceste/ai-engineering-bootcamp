@@ -4,13 +4,13 @@ import json
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
+from typing import Literal
 
 import requests
 
 
 class GenerationError(RuntimeError):
     """The server returned unusable or incomplete output."""
-
 
 @dataclass(frozen=True)
 class Reply:
@@ -70,6 +70,7 @@ class OllamaClient:
         max_tokens: int = 256,
         temperature: float = 0.0,
         top_p: float = 0.95,
+        response_format: Literal["json"] | dict[str, object] | None = None,
     ) -> Reply:
         """Retry only connection timeouts and pre-stream 503 responses."""
         if self.max_retries < 0 or self.timeout <= 0 or max_tokens <= 0:
@@ -90,6 +91,25 @@ class OllamaClient:
                 "top_p": top_p,
             },
         }
+
+
+        if response_format is not None:
+
+            if response_format == "json":
+
+                payload["format"] = "json"
+
+            elif isinstance(response_format, dict) and response_format:
+
+                payload["format"] = response_format
+
+            else:
+
+                raise ValueError(
+                    "response_format must be 'json', "
+                    "a non-empty JSON schema dictionary, or None."
+                )
+
         start = time.perf_counter()
         for attempt in range(1, self.max_retries + 2):
             try:
