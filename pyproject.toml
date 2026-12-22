@@ -22,3 +22,11 @@ transformers = [
     "torch==2.16.0",
     "transformers==5.27.1",
 ]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "projects/ticket_triage/src"}
+packages = ["ticket_triage"]

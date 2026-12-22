@@ -22,3 +22,6 @@ outputs/
 
 .DS_Store
 Thumbs.db
+
+# Python package metadata
+*.egg-info/
