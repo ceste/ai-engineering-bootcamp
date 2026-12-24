@@ -12,9 +12,12 @@ name = "ai-engineering-bootcamp"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "numpy" },
     { name = "pydantic" },
     { name = "pyyaml" },
     { name = "requests" },
+    { name = "torch" },
+    { name = "transformers" },
 ]
 
 [package.optional-dependencies]
@@ -34,10 +37,13 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "bert-score", marker = "extra == 'transformers'", specifier = "==0.3.13" },
+    { name = "numpy", specifier = ">=2.5.5" },
     { name = "pydantic", specifier = ">=2,<3" },
     { name = "pyyaml", specifier = ">=6.0.5" },
     { name = "requests", specifier = ">=2.32,<3" },
+    { name = "torch", specifier = ">=2.16.0" },
     { name = "torch", marker = "extra == 'transformers'", specifier = "==2.16.0" },
+    { name = "transformers", specifier = ">=4.51" },
     { name = "transformers", marker = "extra == 'transformers'", specifier = "==5.27.1" },
 ]
 provides-extras = ["transformers"]
