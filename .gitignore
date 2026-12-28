@@ -25,3 +25,7 @@ Thumbs.db
 
 # Python package metadata
 *.egg-info/
+
+# Generated evaluation artifacts
+labs/week_03/reports/
+labs/week_03/benchmarks/ticket_triage/reviews/
