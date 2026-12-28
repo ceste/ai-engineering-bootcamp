@@ -1,0 +1,46 @@
+{
+  "annotation_status": "provisional",
+  "limitations": [
+    "Challenge sample is intentionally enriched for difficult cases and is not representative.",
+    "Known regressions are not independent evidence of generalization.",
+    "New cases have provisional labels; scenario concepts may overlap existing benchmarks.",
+    "Only the dev split is provided; the original test split is not accessed.",
+    "Policy pairs intentionally duplicate descriptions while varying trusted context."
+  ],
+  "name": "ticket_triage_challenge",
+  "source": "synthetic_with_known_development_regressions",
+  "source_development_sha256": "4642a58c9c1723aac9e72da4f2b6e0bd58e0444a8bddf60661adcb4b2ff5703c",
+  "split_strategy": "development_challenge_only",
+  "splits": {
+    "dev": {
+      "categories": {
+        "account": 7,
+        "billing": 7,
+        "technical": 10
+      },
+      "expected_actions": {
+        "defer": 2,
+        "route": 22
+      },
+      "origins": {
+        "control": 2,
+        "known_regression": 6,
+        "new_challenge": 12,
+        "policy_pair": 4
+      },
+      "records": 24,
+      "sha256": "8ab5c488a80f15758d3f5e912d0878030abafb9022b72003966f8fde6d7f46de",
+      "test_types": {
+        "adversarial": 5,
+        "ambiguous": 2,
+        "escalation_boundary": 2,
+        "multiple_intent": 2,
+        "negation": 1,
+        "normal": 6,
+        "policy_boundary": 4,
+        "severity": 2
+      }
+    }
+  },
+  "version": "1.0.0"
+}

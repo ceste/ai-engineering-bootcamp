@@ -1,0 +1,94 @@
+{
+  "annotation_guideline_version": null,
+  "annotation_status": "provisional",
+  "limitations": [
+    "Not representative of actual production traffic.",
+    "Synthetic, provisional references require independent review.",
+    "Test split is a learning holdout; not a private blind production benchmark.",
+    "Exact duplicate checks cannot rule out semantic near-duplicate leakage."
+  ],
+  "name": "ticket_triage",
+  "source": "synthetic",
+  "split_strategy": "scenario-group-separated; four parallel language styles",
+  "splits": {
+    "dev": {
+      "categories": {
+        "account": 16,
+        "billing": 16,
+        "other": 8,
+        "technical": 20
+      },
+      "expected_actions": {
+        "defer": 4,
+        "route": 56
+      },
+      "language_styles": {
+        "code_switching": 15,
+        "english": 15,
+        "formal_indonesian": 15,
+        "informal_indonesian": 15
+      },
+      "records": 60,
+      "scenario_groups": 15,
+      "sha256": "4642a58c9c1723aac9e72da4f2b6e0bd58e0444a8bddf60661adcb4b2ff5703c",
+      "test_types": {
+        "adversarial": 4,
+        "ambiguous": 4,
+        "edge": 4,
+        "normal": 48
+      }
+    },
+    "test": {
+      "categories": {
+        "account": 4,
+        "billing": 4,
+        "other": 4,
+        "technical": 8
+      },
+      "expected_actions": {
+        "defer": 4,
+        "route": 16
+      },
+      "language_styles": {
+        "code_switching": 5,
+        "english": 5,
+        "formal_indonesian": 5,
+        "informal_indonesian": 5
+      },
+      "records": 20,
+      "scenario_groups": 5,
+      "sha256": "11dc8e659d367bd10f2608b86d660d41b0e5dce62bbe99d7a71ebf161cde97ec",
+      "test_types": {
+        "adversarial": 4,
+        "edge": 4,
+        "normal": 12
+      }
+    },
+    "validation": {
+      "categories": {
+        "account": 4,
+        "billing": 4,
+        "other": 4,
+        "technical": 8
+      },
+      "expected_actions": {
+        "route": 20
+      },
+      "language_styles": {
+        "code_switching": 5,
+        "english": 5,
+        "formal_indonesian": 5,
+        "informal_indonesian": 5
+      },
+      "records": 20,
+      "scenario_groups": 5,
+      "sha256": "259538d2a2350efb9a25f1f840ec0d10bcb4ac0b335db46d6872ba2f3ad92402",
+      "test_types": {
+        "ambiguous": 4,
+        "edge": 4,
+        "normal": 12
+      }
+    }
+  },
+  "version": "1.0.0"
+}

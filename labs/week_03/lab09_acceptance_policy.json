@@ -1,0 +1,15 @@
+{
+  "policy_version": "1.0.0",
+  "purpose": "Illustrative Week 3 development acceptance gates; not production SLAs",
+  "minimum_first_attempt_schema_validity": 0.99,
+  "minimum_post_retry_prediction_coverage": 0.99,
+  "minimum_strict_application_success": 0.85,
+  "minimum_final_route_high_priority_recall": 0.95,
+  "minimum_operational_escalation_recall": 0.95,
+  "minimum_expected_deferral_success": 1.0,
+  "minimum_high_priority_route_support": 5,
+  "minimum_operational_escalation_support": 5,
+  "maximum_new_critical_cases": 0,
+  "maximum_execution_or_trace_errors": 0,
+  "maximum_p95_expected_route_latency_seconds": 5.0
+}
