@@ -31,6 +31,10 @@ from ticket_triage.schemas import (
     TriageStatus,
 )
 
+from ticket_triage.observability import (
+    trace_model_attempt,
+    audit_trace_event,
+)
 
 class TicketClassifier:
     """Classify tickets with bounded retries and human fallback."""
@@ -210,12 +214,20 @@ class TicketClassifier:
 
             try:
 
-                reply = self.client.chat(
-                    messages,
-                    response_format=self.response_schema,
-                    max_tokens=token_budget,
-                    temperature=self.temperature,
-                )
+                # reply = self.client.chat(
+                #     messages,
+                #     response_format=self.response_schema,
+                #     max_tokens=token_budget,
+                #     temperature=self.temperature,
+                # )
+
+                with trace_model_attempt(attempt):
+                    reply = self.client.chat(
+                        messages,
+                        response_format=self.response_schema,
+                        max_tokens=token_budget,
+                        temperature=self.temperature,
+                    )
 
             except requests.ConnectTimeout:
 
@@ -292,6 +304,12 @@ class TicketClassifier:
                         for issue in error.errors()
                     ]
 
+                    audit_trace_event(
+                            "llm_output_validation_failed",
+                            attempt=attempt,
+                            error_types=error_types,
+                        )
+
                     errors.append(
                         f"Attempt {attempt}: "
                         f"Prediction validation failed: "
@@ -310,6 +328,11 @@ class TicketClassifier:
 
                     # Step 4: Validate business policies.
 
+                    audit_trace_event(
+                        "llm_output_validation_passed",
+                        attempt=attempt,
+                    )
+
                     violations = validate_business_rules(
                         prediction,
                         context,
@@ -320,6 +343,13 @@ class TicketClassifier:
                             prediction,
                             context,
                         )
+                    )
+
+                    audit_trace_event(
+                        "business_policy_checked",
+                        attempt=attempt,
+                        violations_count=len(violations),
+                        corrections_count=len(corrections),
                     )
 
                     # Step 5: Determine department.
