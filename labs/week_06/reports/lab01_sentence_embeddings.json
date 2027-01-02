@@ -1,0 +1,147 @@
+{
+  "contrastive_learning": {
+    "before": {
+      "similarities": [
+        0.8,
+        0.6,
+        0.0
+      ],
+      "probabilities": [
+        0.7213991842739688,
+        0.2653879287722419,
+        0.013212886953789416
+      ],
+      "loss": 0.3265626412674703
+    },
+    "improved": {
+      "similarities": [
+        0.95,
+        0.2,
+        0.0
+      ],
+      "probabilities": [
+        0.9688331781784587,
+        0.0227847724612706,
+        0.008382049360270696
+      ],
+      "loss": 0.0316628406549489
+    },
+    "collapsed": {
+      "similarities": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "probabilities": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "loss": 1.0986122886681098
+    }
+  },
+  "embedding_experiment": {
+    "model": "nomic-embed-text:latest",
+    "embedding_shape": [
+      8,
+      768
+    ],
+    "embedding_batch_latency_seconds": 1.2156622550000975,
+    "queries": {
+      "Q01": {
+        "query": "How do we define monthly active users?",
+        "ranking": [
+          {
+            "document_id": "D02",
+            "score": 0.7902752161026001,
+            "label": "relevant_paraphrase",
+            "text": "Monthly active users count distinct subscribers who use the app at least once in a calendar month.",
+            "rank": 1
+          },
+          {
+            "document_id": "D01",
+            "score": 0.7655631303787231,
+            "label": "relevant",
+            "text": "MAU measures the number of unique subscribers active in the application during a calendar month.",
+            "rank": 2
+          },
+          {
+            "document_id": "D03",
+            "score": 0.7017729878425598,
+            "label": "hard_negative",
+            "text": "DAU measures the number of unique subscribers active during a day.",
+            "rank": 3
+          },
+          {
+            "document_id": "D04",
+            "score": 0.6449220776557922,
+            "label": "contradiction",
+            "text": "MAU counts every app session during a calendar month, including repeat visits.",
+            "rank": 4
+          },
+          {
+            "document_id": "D06",
+            "score": 0.4858629107475281,
+            "label": "relevant_indonesian",
+            "text": "MAU adalah jumlah pelanggan unik yang aktif di aplikasi setidaknya sekali dalam satu bulan kalender.",
+            "rank": 5
+          },
+          {
+            "document_id": "D05",
+            "score": 0.48365578055381775,
+            "label": "unrelated",
+            "text": "Customers can purchase internet packages through the application.",
+            "rank": 6
+          }
+        ]
+      },
+      "Q02": {
+        "query": "Bagaimana definisi pengguna aktif bulanan?",
+        "ranking": [
+          {
+            "document_id": "D06",
+            "score": 0.7054629921913147,
+            "label": "relevant_indonesian",
+            "text": "MAU adalah jumlah pelanggan unik yang aktif di aplikasi setidaknya sekali dalam satu bulan kalender.",
+            "rank": 1
+          },
+          {
+            "document_id": "D03",
+            "score": 0.5309597253799438,
+            "label": "hard_negative",
+            "text": "DAU measures the number of unique subscribers active during a day.",
+            "rank": 2
+          },
+          {
+            "document_id": "D01",
+            "score": 0.5253022313117981,
+            "label": "relevant",
+            "text": "MAU measures the number of unique subscribers active in the application during a calendar month.",
+            "rank": 3
+          },
+          {
+            "document_id": "D02",
+            "score": 0.46940216422080994,
+            "label": "relevant_paraphrase",
+            "text": "Monthly active users count distinct subscribers who use the app at least once in a calendar month.",
+            "rank": 4
+          },
+          {
+            "document_id": "D04",
+            "score": 0.4662090241909027,
+            "label": "contradiction",
+            "text": "MAU counts every app session during a calendar month, including repeat visits.",
+            "rank": 5
+          },
+          {
+            "document_id": "D05",
+            "score": 0.4258933961391449,
+            "label": "unrelated",
+            "text": "Customers can purchase internet packages through the application.",
+            "rank": 6
+          }
+        ]
+      }
+    }
+  }
+}

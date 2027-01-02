@@ -1,0 +1,1882 @@
+[
+  {
+    "query_id": "Q01",
+    "qrels": {
+      "D02": 2,
+      "D11": 2
+    },
+    "transformation_latency": 2.1724124789998314,
+    "variants": {
+      "original": {
+        "query": "How do I reset a forgotten password?",
+        "results": [
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.031754032258064516,
+            "dense_rank": 4,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.031746031746031744,
+            "dense_rank": 3,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.03076923076923077,
+            "dense_rank": 5,
+            "sparse_rank": 5
+          },
+          {
+            "id": "D08",
+            "text": "If internet speeds are slow, restart the router and run a speed test.",
+            "rrf_score": 0.029631255487269532,
+            "dense_rank": 8,
+            "sparse_rank": 7
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.015625,
+            "dense_rank": null,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": null,
+            "sparse_rank": 6
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          },
+          "8": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          }
+        }
+      },
+      "rewritten": {
+        "query": "How to reset a forgotten password",
+        "results": [
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.0315136476426799,
+            "dense_rank": 2,
+            "sparse_rank": 5
+          },
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.03149801587301587,
+            "dense_rank": 4,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.030776515151515152,
+            "dense_rank": 6,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.029850746268656716,
+            "dense_rank": 7,
+            "sparse_rank": 7
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": null,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      "expanded": {
+        "query": "How do I reset a forgotten password? How to reset a lost password How to recover a forgotten password How to reset a lost password",
+        "results": [
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.03149801587301587,
+            "dense_rank": 4,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.03125763125763126,
+            "dense_rank": 3,
+            "sparse_rank": 5
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.031009615384615385,
+            "dense_rank": 5,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D08",
+            "text": "If internet speeds are slow, restart the router and run a speed test.",
+            "rrf_score": 0.029857397504456328,
+            "dense_rank": 6,
+            "sparse_rank": 8
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.029631255487269532,
+            "dense_rank": 8,
+            "sparse_rank": 7
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": null,
+            "sparse_rank": 2
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          },
+          "8": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          }
+        }
+      }
+    }
+  },
+  {
+    "query_id": "Q02",
+    "qrels": {
+      "D01": 2
+    },
+    "transformation_latency": 0.8758112490013445,
+    "variants": {
+      "original": {
+        "query": "Where can I update my existing password?",
+        "results": [
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.03200204813108039,
+            "dense_rank": 3,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      "rewritten": {
+        "query": "Where can I update my existing password?",
+        "results": [
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.03200204813108039,
+            "dense_rank": 3,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      "expanded": {
+        "query": "Where can I update my existing password? How to change my current password Where to reset my password How to update my password securely Where is the password update option",
+        "results": [
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.03225806451612903,
+            "dense_rank": 2,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.03055037313432836,
+            "dense_rank": 4,
+            "sparse_rank": 7
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.030536130536130537,
+            "dense_rank": 6,
+            "sparse_rank": 5
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": null,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.015625,
+            "dense_rank": null,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "query_id": "Q03",
+    "qrels": {
+      "D05": 2,
+      "D13": 2,
+      "D07": 1
+    },
+    "transformation_latency": 0.9913523249997525,
+    "variants": {
+      "original": {
+        "query": "I was billed twice for one transaction.",
+        "results": [
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": null,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D15",
+            "text": "Download your monthly invoice from the billing history page.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.5562983930884396
+          },
+          "8": {
+            "precision": 0.375,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.7978434923850986
+          }
+        }
+      },
+      "rewritten": {
+        "query": "I was charged twice for the same transaction",
+        "results": [
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.031754032258064516,
+            "dense_rank": 4,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.03055037313432836,
+            "dense_rank": 7,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D15",
+            "text": "Download your monthly invoice from the billing history page.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": null,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": null,
+            "sparse_rank": 5
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.6732934624429354
+          },
+          "8": {
+            "precision": 0.375,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.8487860664746788
+          }
+        }
+      },
+      "expanded": {
+        "query": "I was billed twice for one transaction. I was billed twice for one transaction I received two charges for a single transaction Duplicate billing for one transaction Same transaction billed twice",
+        "results": [
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D15",
+            "text": "Download your monthly invoice from the billing history page.",
+            "rrf_score": 0.03200204813108039,
+            "dense_rank": 2,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.03128054740957967,
+            "dense_rank": 6,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.015625,
+            "dense_rank": null,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": null,
+            "sparse_rank": 5
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.5562983930884396
+          },
+          "8": {
+            "precision": 0.25,
+            "recall": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.6280335914305488
+          }
+        }
+      }
+    }
+  },
+  {
+    "query_id": "Q04",
+    "qrels": {
+      "D09": 2,
+      "D12": 2,
+      "D10": 1
+    },
+    "transformation_latency": 0.9387901929985674,
+    "variants": {
+      "original": {
+        "query": "My internet is completely disconnected.",
+        "results": [
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.03225806451612903,
+            "dense_rank": 2,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D08",
+            "text": "If internet speeds are slow, restart the router and run a speed test.",
+            "rrf_score": 0.03125763125763126,
+            "dense_rank": 5,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9072836011519267
+          },
+          "8": {
+            "precision": 0.375,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9733360964168419
+          }
+        }
+      },
+      "rewritten": {
+        "query": "My internet is completely disconnected",
+        "results": [
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.03225806451612903,
+            "dense_rank": 2,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D08",
+            "text": "If internet speeds are slow, restart the router and run a speed test.",
+            "rrf_score": 0.03149801587301587,
+            "dense_rank": 4,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9072836011519267
+          },
+          "8": {
+            "precision": 0.375,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9790187994940358
+          }
+        }
+      },
+      "expanded": {
+        "query": "My internet is completely disconnected. My internet connection is completely down My internet is completely offline My internet is completely disconnected from the network",
+        "results": [
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D08",
+            "text": "If internet speeds are slow, restart the router and run a speed test.",
+            "rrf_score": 0.031746031746031744,
+            "dense_rank": 3,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.0315136476426799,
+            "dense_rank": 2,
+            "sparse_rank": 5
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.03125,
+            "dense_rank": 4,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.03007688828584351,
+            "dense_rank": 7,
+            "sparse_rank": 6
+          },
+          {
+            "id": "D15",
+            "text": "Download your monthly invoice from the billing history page.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": null,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.8344475896326595
+          },
+          "8": {
+            "precision": 0.375,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9143091486983557
+          }
+        }
+      }
+    }
+  },
+  {
+    "query_id": "Q05",
+    "qrels": {
+      "D11": 2,
+      "D02": 2
+    },
+    "transformation_latency": 1.3321237489999476,
+    "variants": {
+      "original": {
+        "query": "Bagaimana cara mengatasi lupa kata sandi?",
+        "results": [
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.6131471927654584
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.6131471927654584
+          }
+        }
+      },
+      "rewritten": {
+        "query": "Bagaimana cara mengatasi lupa kata sandi?",
+        "results": [
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.6131471927654584
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.6131471927654584
+          }
+        }
+      },
+      "expanded": {
+        "query": "Bagaimana cara mengatasi lupa kata sandi? cara mengatasi lupa kata sandi cara mengingat kembali kata sandi yang lupa cara mengatasi lupa password cara mengingat kembali password yang lupa",
+        "results": [
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.0315136476426799,
+            "dense_rank": 5,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.031024531024531024,
+            "dense_rank": 6,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          },
+          "8": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          }
+        }
+      }
+    }
+  },
+  {
+    "query_id": "Q06",
+    "qrels": {
+      "D13": 2,
+      "D05": 2,
+      "D07": 1
+    },
+    "transformation_latency": 1.2193943660004152,
+    "variants": {
+      "original": {
+        "query": "Pembayaran saya terpotong dua kali.",
+        "results": [
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.5562983930884396
+          },
+          "8": {
+            "precision": 0.25,
+            "recall": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.7715039881147672
+          }
+        }
+      },
+      "rewritten": {
+        "query": "Pembayaran saya terpotong dua kali",
+        "results": [
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D09",
+            "text": "If there is no internet connection, check the network cable and router.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.5562983930884396
+          },
+          "8": {
+            "precision": 0.25,
+            "recall": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.7715039881147672
+          }
+        }
+      },
+      "expanded": {
+        "query": "Pembayaran saya terpotong dua kali. Pembayaran saya terpotong dua kali Pembayaran saya terpotong dua kali Pembayaran saya terpotong dua kali Pembayaran saya terpotong dua kali",
+        "results": [
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D10",
+            "text": "A red optical signal indicator may indicate a fibre connection fault.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.5562983930884396
+          },
+          "8": {
+            "precision": 0.25,
+            "recall": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.7715039881147672
+          }
+        }
+      }
+    }
+  },
+  {
+    "query_id": "Q07",
+    "qrels": {
+      "D14": 2
+    },
+    "transformation_latency": 0.958301806000236,
+    "variants": {
+      "original": {
+        "query": "Someone asked me to share my OTP.",
+        "results": [
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.03252247488101534,
+            "dense_rank": 1,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.01639344262295082,
+            "dense_rank": null,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": null,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      "rewritten": {
+        "query": "How to share OTP securely with someone",
+        "results": [
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": null,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": null,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      "expanded": {
+        "query": "Someone asked me to share my OTP. How to share OTP securely with another person How to safely share one-time password with someone How to securely transfer OTP to another person",
+        "results": [
+          {
+            "id": "D14",
+            "text": "Never share your one-time verification code with anyone.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D01",
+            "text": "Change your current password in account security settings.",
+            "rrf_score": 0.03200204813108039,
+            "dense_rank": 2,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.03125763125763126,
+            "dense_rank": 3,
+            "sparse_rank": 5
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": null,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.015625,
+            "dense_rank": null,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "query_id": "Q08",
+    "qrels": {
+      "D15": 2
+    },
+    "transformation_latency": 1.017789610001273,
+    "variants": {
+      "original": {
+        "query": "Where can I get my monthly bill?",
+        "results": [
+          {
+            "id": "D15",
+            "text": "Download your monthly invoice from the billing history page.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      "rewritten": {
+        "query": "Where can I get my monthly bill?",
+        "results": [
+          {
+            "id": "D15",
+            "text": "Download your monthly invoice from the billing history page.",
+            "rrf_score": 0.03278688524590164,
+            "dense_rank": 1,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.016129032258064516,
+            "dense_rank": 2,
+            "sparse_rank": null
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015625,
+            "dense_rank": 4,
+            "sparse_rank": null
+          },
+          {
+            "id": "D13",
+            "text": "Jika pembayaran terdebit dua kali, hubungi layanan tagihan untuk pengembalian dana.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D04",
+            "text": "Accounts are temporarily locked after repeated failed login attempts.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.014925373134328358,
+            "dense_rank": 7,
+            "sparse_rank": null
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      "expanded": {
+        "query": "Where can I get my monthly bill? How to get my monthly bill online Where to find my monthly bill payment How to access my monthly bill statement Where can I pay my monthly bill",
+        "results": [
+          {
+            "id": "D15",
+            "text": "Download your monthly invoice from the billing history page.",
+            "rrf_score": 0.032266458495966696,
+            "dense_rank": 1,
+            "sparse_rank": 3
+          },
+          {
+            "id": "D06",
+            "text": "A pending payment may take up to 24 hours to complete.",
+            "rrf_score": 0.032018442622950824,
+            "dense_rank": 4,
+            "sparse_rank": 1
+          },
+          {
+            "id": "D03",
+            "text": "Change your six-digit payment PIN in the payment settings.",
+            "rrf_score": 0.031754032258064516,
+            "dense_rank": 2,
+            "sparse_rank": 4
+          },
+          {
+            "id": "D07",
+            "text": "Approved refunds are returned to the original payment method.",
+            "rrf_score": 0.031054405392392875,
+            "dense_rank": 7,
+            "sparse_rank": 2
+          },
+          {
+            "id": "D05",
+            "text": "If you were charged twice for a top-up, contact billing support for a refund.",
+            "rrf_score": 0.015873015873015872,
+            "dense_rank": 3,
+            "sparse_rank": null
+          },
+          {
+            "id": "D02",
+            "text": "If you forgot your password, request a reset link by email.",
+            "rrf_score": 0.015384615384615385,
+            "dense_rank": 5,
+            "sparse_rank": null
+          },
+          {
+            "id": "D11",
+            "text": "Jika lupa kata sandi, minta tautan reset melalui email.",
+            "rrf_score": 0.015151515151515152,
+            "dense_rank": 6,
+            "sparse_rank": null
+          },
+          {
+            "id": "D12",
+            "text": "Jika internet terputus, periksa kabel jaringan dan router.",
+            "rrf_score": 0.014705882352941176,
+            "dense_rank": 8,
+            "sparse_rank": null
+          }
+        ],
+        "metrics": {
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "8": {
+            "precision": 0.125,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      }
+    }
+  }
+]
